@@ -51,7 +51,7 @@ json-patch = "4"
 backon = "1"
 
 # metrics / tracing
-metrics = "0.24"
+metrics = "0.25"
 metrics-exporter-prometheus = { version = "0.19", default-features = false, features = [
     "http-listener",
 ] }
